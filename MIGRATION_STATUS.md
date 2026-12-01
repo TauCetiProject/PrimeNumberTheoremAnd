@@ -1,10 +1,10 @@
 # Migration status
 
-Updated 28 November 2026. [ROADMAPS.md](ROADMAPS.md) lists the one group that still needs additional roadmap authorization; everything else outside `Unused/` is blueprint glue over Mathlib and Tau Ceti.
+Updated 1 December 2026. [ROADMAPS.md](ROADMAPS.md) lists the one remaining group, the `arctan` block offered to Mathlib; everything else outside `Unused/` is blueprint glue over Mathlib and Tau Ceti.
 
-Pins: Lean **v4.37.0-rc1**, Mathlib **31ce06eaadf4a200c0e1407c5f10953cf606b8f8**, Tau Ceti **9f9b83d89310ef42af5e39909d921db244f24e9b**.
+Pins: Lean **v4.37.0-rc1**, Mathlib **31ce06eaadf4a200c0e1407c5f10953cf606b8f8**, Tau Ceti **91605393c18907b1fc127e1cd437538ba3767ebd**.
 
-The 19 Lean files (including the root import file) contain **6,590 lines**; the four `Unused/` files account for **2,758**, leaving **3,832 active lines**. `Unused/` and IEANTN remain outside migration scope.
+The 19 Lean files (including the root import file) contain **6,289 lines**; the four `Unused/` files account for **2,758**, leaving **3,531 active lines**. `Unused/` and IEANTN remain outside migration scope.
 
 ## Prime number theorem
 
@@ -27,11 +27,14 @@ prime-power steps are Tau Ceti's (`sum_divisors_filter_sq_dvd_moebius`, with `μ
 `2^{ω(n)} ≤ σ₀(n)` sit on Tau Ceti's `LSeries_totient` (AnalyticNumberTheoryPartIII §11.4, whose
 targets are all on Tau Ceti main) and `two_pow_cardDistinctFactors_le_sigma_zero`.
 
-## Remaining roadmap gap
+## Remaining material
 
-The one group in ROADMAPS.md is the Laplace-weighted sinc integrals (offered to Mathlib) and
-pointwise Laplace inversion under Dini hypotheses, whose Fourier reductions go through Tau Ceti's
-truncated Mellin inversion step.
+Pointwise Laplace and Mellin inversion at a Dini point are Tau Ceti's
+`tendsto_truncated_laplaceInv_of_dini` and `tendsto_truncated_mellinInv_of_dini`
+(AnalyticNumberTheoryPartIII §7.3), and the fork's bilateral Laplace wrappers have been removed.
+The one group in ROADMAPS.md is the `arctan` block in `LaplaceInversion.lean`,
+`∫₀^∞ e^{−ax} sin x / x dx = arctan(1/a)` and its `a → 0⁺` limit, offered to Mathlib as
+https://github.com/leanprover-community/mathlib4/pull/46525.
 
 ## Validation
 

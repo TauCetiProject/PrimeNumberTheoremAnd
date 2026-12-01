@@ -32,7 +32,7 @@ rev = "31ce06eaadf4a200c0e1407c5f10953cf606b8f8"
 [[require]]
 name = "TauCeti"
 git = "https://github.com/TauCetiProject/TauCeti.git"
-rev = "9f9b83d89310ef42af5e39909d921db244f24e9b"
+rev = "91605393c18907b1fc127e1cd437538ba3767ebd"
 
 [[lean_lib]]
 name = "PrimeNumberTheoremAnd"
